@@ -1,0 +1,670 @@
+2026-04-15 11:18:02.233394 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:18:02.236716 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:18:02.773533 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:18:42.435823 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:18:42.569424 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:31:27.467581 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:31:27.473909 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:31:27.771337 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:31:38.339078 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:31:38.342313 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:32:03.138663 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:32:03.142881 - ⚠️ Suspicious DNS response from 10.228.103.2
+2026-04-15 11:59:46.599169 - ⚠️ Suspicious DNS response from 8.8.8.8
+2026-04-15 11:59:51.051349 - ⚠️ Suspicious DNS response from 8.8.8.8
+2026-04-15 11:59:51.153944 - ⚠️ Suspicious DNS response from 8.8.8.8
+2026-04-15 11:59:51.463888 - ⚠️ Suspicious DNS response from 8.8.8.8
+[ALERT] 2026-05-02 02:50:39.913875 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:50:40.723106 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:10.759266 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:10.843200 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:11.321892 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:11.430254 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:13.611150 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:18.613971 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:19.371169 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:19.873092 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com
+[ALERT] 2026-05-02 02:51:19.936416 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com
+[ALERT] 2026-05-02 02:51:23.931904 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:51:24.387645 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:24.557368 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com
+[ALERT] 2026-05-02 02:51:24.681811 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com
+[ALERT] 2026-05-02 02:51:28.901840 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:51:29.534856 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:51:29.661303 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com.mshome.net
+[ALERT] 2026-05-02 02:51:29.892068 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com.mshome.net
+[ALERT] 2026-05-02 02:51:31.367821 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:34.456064 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:34.527064 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:34.531236 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:34.929867 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com.mshome.net
+[ALERT] 2026-05-02 02:51:34.990241 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:51:35.098561 | ⚠️ Suspicious DNS response from 192.168.137.1 for google.com.mshome.net
+[ALERT] 2026-05-02 02:51:36.351001 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:36.790636 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:51:41.356406 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:41.484122 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:51:41.786350 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:41.787909 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:42.207444 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:42.268984 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:42.795432 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:42.797814 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:42.841466 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:42.946304 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:44.824570 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:44.835167 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:46.360380 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:46.763145 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:51:49.832216 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:49.896878 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:50.828752 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:50.889429 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:54.850517 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:55.043462 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:51:55.856107 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:51:56.251487 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:51:59.856085 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:00.170524 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:00.838326 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:00.844024 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:02.839357 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:03.106456 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:04.892983 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:04.907079 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:05.068664 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in
+[ALERT] 2026-05-02 02:52:05.164432 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in
+[ALERT] 2026-05-02 02:52:05.839948 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:06.075806 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:07.006833 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:07.022379 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:07.032716 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:07.408324 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:07.846002 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:07.899108 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:08.016403 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:08.026241 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:08.036039 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:08.126315 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:09.913357 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:09.920978 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:09.929612 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in
+[ALERT] 2026-05-02 02:52:10.145051 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:10.159405 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:10.368043 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in
+[ALERT] 2026-05-02 02:52:12.852645 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:13.252624 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:14.908148 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:14.912354 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:15.063759 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:15.074819 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in.mshome.net
+[ALERT] 2026-05-02 02:52:15.134507 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in.mshome.net
+[ALERT] 2026-05-02 02:52:15.521329 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:16.054921 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:16.066841 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:17.863196 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:18.267170 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:19.918824 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:19.920437 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:20.068232 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:20.078140 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:20.138814 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in.mshome.net
+[ALERT] 2026-05-02 02:52:20.194608 | ⚠️ Suspicious DNS response from 192.168.137.1 for amazon.in.mshome.net
+[ALERT] 2026-05-02 02:52:21.060322 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:22.047395 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:25.074719 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:25.142543 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:26.079682 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:26.092338 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:28.058684 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:28.066397 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:31.072568 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:31.338631 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:33.065379 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:33.128077 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:52:38.068339 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:38.246822 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:52:43.074288 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:52:43.473014 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:54:05.990124 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:06.000370 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:06.255357 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:06.318088 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:07.003292 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:07.016843 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:07.383594 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:07.455336 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:09.055678 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:09.078038 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:14.054716 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:14.119175 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:15.052344 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:15.209523 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:19.060469 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:19.155157 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:54:20.060536 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:20.164165 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:24.063415 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:24.143868 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:54:25.071391 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:25.519939 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:54:27.060820 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:27.129666 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:30.076519 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:30.363299 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:54:32.071327 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:32.121827 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:54:37.081618 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:37.482718 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:54:42.083770 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:54:42.525700 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:01.731717 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:01.735237 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:01.991972 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:02.077752 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:06.740163 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:06.743135 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:06.763554 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:07.089450 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:11.750417 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:11.757466 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:11.859308 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:11.956183 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:16.222089 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:16.272879 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:16.556688 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:16.860289 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:17.166412 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:17.183921 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:17.196101 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:17.338013 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:17.582428 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:17.598366 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:17.605217 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:17.699243 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:19.266401 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:19.713711 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:24.270465 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:24.293160 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:25.272509 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:25.329086 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:25.424880 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:25.427153 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:25.673779 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:25.810050 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:29.276757 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:29.683813 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:30.279580 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:30.434280 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:30.443372 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:30.447942 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:30.526957 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:30.677585 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:34.283755 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:34.672371 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:35.283109 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:35.299801 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:35.440195 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:35.442643 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:35.451084 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:35.514858 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:37.286223 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:37.410215 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:40.299216 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:40.446990 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:40.451428 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:40.457358 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:40.613519 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:40.688768 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:42.288894 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:42.389231 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:55:47.293950 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:47.375949 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:55:52.298165 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:55:52.736596 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:56:17.427036 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:17.447263 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:33.939523 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:33.963824 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:34.348184 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:34.375712 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:34.442867 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:34.733877 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:35.355986 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:35.358050 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:35.412324 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:35.494255 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:36.425273 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:36.432022 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:36.759924 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:36.824671 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:37.379069 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:37.396835 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:37.468806 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:37.470324 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:37.476016 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:37.538562 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:39.457398 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:39.628430 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:42.399993 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:42.428100 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:43.386202 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:43.402831 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:44.460823 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:44.486260 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:45.463976 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:45.511359 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:47.392308 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:47.834241 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:56:48.400055 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:48.541895 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:48.705758 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:48.709521 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:48.958146 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com
+[ALERT] 2026-05-02 02:56:49.055230 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com
+[ALERT] 2026-05-02 02:56:49.467282 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:49.872495 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:56:50.468215 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:50.906522 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:52.404501 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:52.545957 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:56:53.405368 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:53.415865 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:56:53.715248 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:53.716632 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:53.727702 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com
+[ALERT] 2026-05-02 02:56:53.867660 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com
+[ALERT] 2026-05-02 02:56:54.470863 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:54.926131 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:56:55.423258 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:55.435863 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:56:55.494521 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:55.501674 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:56:57.456612 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:57.869611 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:56:58.415059 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:58.559582 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:56:58.723620 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:58.725128 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:56:58.812060 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com.mshome.net
+[ALERT] 2026-05-02 02:56:58.881367 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com.mshome.net
+[ALERT] 2026-05-02 02:57:00.430788 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:00.479500 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:00.500438 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 02:57:00.835219 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:02.462275 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:02.470936 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:03.733670 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:03.736621 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:04.116816 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com.mshome.net
+[ALERT] 2026-05-02 02:57:04.164052 | ⚠️ Suspicious DNS response from 192.168.137.1 for goole.com.mshome.net
+[ALERT] 2026-05-02 02:57:05.433066 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:05.754806 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:57:07.469597 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:07.598028 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:10.435883 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:10.924012 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 02:57:11.014484 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:11.018498 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:11.288328 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:11.356261 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:12.027097 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:12.030026 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:12.048702 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:12.115306 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:12.474609 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:13.028194 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:14.053578 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:14.068823 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:19.061746 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:19.103000 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:20.053630 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:20.714755 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:24.071280 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:24.515303 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:25.059906 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:25.073880 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:29.073449 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:29.147398 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:30.091928 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:30.115161 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:32.115565 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:32.499108 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:34.211168 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:34.220821 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:34.234341 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:34.704875 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:35.104506 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:35.234219 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:35.247358 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:35.254348 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:35.365453 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:35.450093 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:37.102451 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:37.142190 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:37.335374 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:37.348401 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:42.094536 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:42.293871 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:42.300199 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:42.544556 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:43.279119 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:43.869536 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:47.102371 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:47.295979 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:47.314136 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:47.613620 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:48.287052 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:48.304493 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:52.299753 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:52.579284 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:53.296069 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:53.328316 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:57:55.274355 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:55.452716 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:57:58.306458 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:57:58.729896 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:58:00.278521 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:58:00.312382 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 02:58:05.305933 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:58:05.710087 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 02:58:10.298812 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 02:58:10.660916 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:00:05.014057 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:00:06.017875 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:00:10.083766 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:00:11.122307 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:00:15.095913 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:00:16.055965 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:00:18.070002 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:00:21.439589 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:00:23.043760 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:00:28.189524 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:00:33.429484 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:01:24.158210 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:24.464766 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:25.074257 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:25.283320 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:26.915623 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:32.171071 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:32.824338 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:36.625918 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:36.767960 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:36.942173 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:36.980198 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:01:37.567069 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:37.574498 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:37.604004 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:37.831497 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:38.044986 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:38.064289 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:39.619004 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:39.669276 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:41.852445 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:41.979981 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:01:42.787866 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:42.806455 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:01:44.643591 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:44.677019 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:45.437003 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:45.460902 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:45.792679 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:45.829587 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:47.791693 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:48.233735 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:01:49.724047 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:49.956057 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:49.975395 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:01:50.558742 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:01:51.105155 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:51.111325 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:54.670532 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:54.949379 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:54.963313 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:01:55.099240 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:01:55.641720 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:55.644698 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:01:57.596033 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:57.649344 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:01:59.677914 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:59.679864 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:01:59.946663 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:00.227836 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:00.294571 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:00.412984 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com.mshome.net
+[ALERT] 2026-05-02 03:02:00.648255 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:00.697257 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:00.699607 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:00.710405 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:00.881106 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:01.111024 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:02.603372 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:02.622276 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:02.746961 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:02.757309 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:07.610829 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:07.719212 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:07.750630 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:07.829981 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:08.720857 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:08.757911 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:12.614950 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:12.730712 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:12.751911 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:12.854192 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:13.727370 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:14.145508 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:17.735076 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:18.135742 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:18.748816 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:18.767694 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:20.733739 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:20.832202 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:23.750122 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:24.083663 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:25.735134 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:25.761192 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net
+[ALERT] 2026-05-02 03:02:30.738062 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:31.147790 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:35.746768 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:36.272467 | ⚠️ Suspicious DNS response from 192.168.137.1 for main.vscode-cdn.net.mshome.net
+[ALERT] 2026-05-02 03:02:47.344030 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:47.350553 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:47.751378 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:02:47.987117 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:02:48.359406 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:48.365653 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:48.375389 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:02:48.924742 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:02:50.382558 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:50.650766 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:02:55.396025 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:55.407251 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:02:56.385702 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:02:56.396123 | ⚠️ Suspicious DNS response from 192.168.137.1 for mobile.events.data.microsoft.com
+[ALERT] 2026-05-02 03:03:30.242076 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:30.976767 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:30.980246 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:32.774121 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:32.775651 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:32.999827 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:35.246914 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:35.250795 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:37.776294 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:37.779062 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:38.007760 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:39.006778 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:40.254633 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:40.256884 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:42.785155 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:42.787646 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:43.013613 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:44.007808 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:48.030648 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:49.014061 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:51.011162 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:54.016154 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:03:56.026505 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:01.028202 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:06.034044 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:12.942888 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:12.952181 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:13.958933 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:13.960095 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:15.985211 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:20.988168 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:21.994238 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:22.985842 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:22.986996 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:25.996394 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:27.004358 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:27.992495 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:27.994721 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:31.002398 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:32.008391 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:32.997622 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:33.000078 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:34.009959 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:37.015874 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:38.004066 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:38.008196 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:39.036437 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:44.055138 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:45.231003 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:45.237714 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:46.243483 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:46.245950 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:48.267704 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:49.074878 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:53.273454 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:54.272889 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:58.278633 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:04:59.273107 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:03.284840 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:04.279285 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:06.285684 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:09.305037 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:11.279703 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:16.287397 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:05:21.294386 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:23.096625 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:23.106118 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:23.959812 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:23.970193 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:26.181409 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:30.993996 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:31.988514 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:36.002720 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:36.992086 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:41.009567 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:42.000929 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:43.998209 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:46.019173 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:46.020813 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:47.007561 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:47.063610 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:47.067967 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:49.003848 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:49.078597 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:54.007873 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:54.075494 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:55.075636 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:59.012204 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:07:59.083110 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:00.079889 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:04.089676 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:05.084370 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:07.076712 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:10.090235 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:12.079869 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:17.084259 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:08:22.088115 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:21.298935 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:21.307321 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:26.325340 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:26.330014 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:28.122900 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:28.128496 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:29.133124 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:29.135110 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:31.155027 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:31.332146 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:31.336211 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:36.159692 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:36.338834 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:36.344865 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:37.157115 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:41.163914 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:42.161707 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:44.557839 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:44.560711 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:46.168689 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:47.163823 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:49.159020 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:49.564030 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:49.568165 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:51.174173 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:51.177573 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:52.167979 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:52.185674 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:52.187101 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:54.163814 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:54.210326 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:54.568169 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:54.570646 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:59.167029 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:59.215251 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:59.585767 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:09:59.587484 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:00.212758 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:04.174996 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:04.222917 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:05.216125 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:09.269805 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:10.220737 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:12.215803 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:15.226172 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:17.222627 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:17.677664 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:17.679111 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:18.722028 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:18.723206 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:20.747605 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:22.248591 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:25.753498 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:26.746939 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:27.275922 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:30.762125 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:31.756704 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:35.768594 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:36.761810 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:38.754501 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:40.782662 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:40.784100 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:41.764447 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:41.788119 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:41.791651 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:43.756419 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:43.814818 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:48.760789 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:48.826040 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:49.816002 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:53.765777 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:53.830344 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:54.886867 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:58.835255 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:10:59.899687 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:01.816926 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:04.905583 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:06.294119 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:06.315214 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:06.339985 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:06.363978 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:06.827665 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:07.366093 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:07.389857 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:09.397339 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:11.288681 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:11.289897 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:11.839716 | 🚨 Possible DNS flood from 10.0.2.15
+[ALERT] 2026-05-02 03:11:14.400672 | 🚨 Possible DNS flood from 10.0.2.15
